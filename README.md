@@ -1,4 +1,4 @@
-# Numerical Analysis — Computational Coursework
+# Numerical Methods Portfolio
 
 A collection of Spring 2026 Honors Numerical Analysis coursework at NYU Courant by Demetri Furman, organized around concrete computational problems: nonlinear equations, linear systems, least squares, eigenvalue sensitivity, interpolation, boundary-value problems, Fourier approximation, and quadrature.
 
