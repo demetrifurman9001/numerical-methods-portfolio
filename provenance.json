@@ -1,0 +1,173 @@
+[
+  {
+    "source_filename": "NumericalAnalysis1.ipynb",
+    "source_sha256": "e60b794e982c73246251305b4d4b0f4a4da53b24b8e98d3ea1ccc4ea79817512",
+    "portfolio_file": "notebooks/01-root-finding-and-floating-point.ipynb",
+    "code_cells": [
+      {
+        "source_cell": 0,
+        "portfolio_cell": 1,
+        "sha256": "1697c4057f673a7ac76901ffc1a30c6fc76b6195bece455fe14828bf90c4634a"
+      },
+      {
+        "source_cell": 2,
+        "portfolio_cell": 2,
+        "sha256": "fb94ee9fec29ab599986b63bce2d622876e295c0c996fadf1de4bd50f5c8c326"
+      },
+      {
+        "source_cell": 3,
+        "portfolio_cell": 3,
+        "sha256": "bfe971ad28646bca8ad873a84f602f8a62830e3213b4c223c3dfe6c67563856b"
+      },
+      {
+        "source_cell": 4,
+        "portfolio_cell": 4,
+        "sha256": "a976078f579fcfabab6554973bfc1ebd0139138c62c4367b7b0ea58033d1ae1a"
+      },
+      {
+        "source_cell": 5,
+        "portfolio_cell": 5,
+        "sha256": "6414b33c9d7668a85cee4850f310082e71579086a7fe1260b60d496c4d5b4f2c"
+      },
+      {
+        "source_cell": 7,
+        "portfolio_cell": 7,
+        "sha256": "b6a26e6d428807b9e039ca3e4b5e439369d68c8cd1a60315fb0d61f48cef666d"
+      },
+      {
+        "source_cell": 9,
+        "portfolio_cell": 9,
+        "sha256": "e80e6cd5e4aed133858f2384ca64c224dda92b28c984dd1e1dc0129375b9617c"
+      },
+      {
+        "source_cell": 14,
+        "portfolio_cell": 14,
+        "sha256": "b9b52d355b2c145dd1f6ff92b853283aaf35823e6b1d031dd7b95a05f991bbae"
+      }
+    ]
+  },
+  {
+    "source_filename": "NumericalAnalysis2.ipynb",
+    "source_sha256": "77ecbbce7de562de0702f447b2c4c5304df406876ca7ad624fef9a547eb76a68",
+    "portfolio_file": "notebooks/02-back-substitution.ipynb",
+    "code_cells": [
+      {
+        "source_cell": 0,
+        "portfolio_cell": 1,
+        "sha256": "4901ac6c4603b491fc38c238fec47a142ab75f989c02d243d8e453e39fa387c4"
+      }
+    ]
+  },
+  {
+    "source_filename": "NumericalAnaysis3.ipynb",
+    "source_sha256": "f6cad052acb6c8d5e425800e36d45eebe5b1801917b9200180ca2eb717dc095e",
+    "portfolio_file": "notebooks/03-least-squares-and-conditioning.ipynb",
+    "code_cells": [
+      {
+        "source_cell": 0,
+        "portfolio_cell": 1,
+        "sha256": "f5c122a22b3ad4782ba30e89ac466ba2137b27333ba0d888232cbc41ecff3f09"
+      }
+    ]
+  },
+  {
+    "source_filename": "Untitled-1.ipynb",
+    "source_sha256": "176c197155c23f31188b61e00de70dda80f6f9476aae47b460190a8576fea7e0",
+    "portfolio_file": "notebooks/04-eigenvalues-and-sensitivity.ipynb",
+    "code_cells": [
+      {
+        "source_cell": 0,
+        "portfolio_cell": 1,
+        "sha256": "84fb54eefda14ec2ca707fe667bec5528feaa7828c6dd09b6075da6ae82f9996"
+      },
+      {
+        "source_cell": 3,
+        "portfolio_cell": 4,
+        "sha256": "08217c6fc38f6a8df7bb8908dc388e2970b0245901cf650d99a7c02a21770b67"
+      },
+      {
+        "source_cell": 6,
+        "portfolio_cell": 7,
+        "sha256": "39b767778669360ff1fbe7a94a3225401cd3b397bd67746e66fcb1d6e2c6f846"
+      }
+    ]
+  },
+  {
+    "source_filename": "Untitled-2.ipynb",
+    "source_sha256": "a356dec87b9884dcdfc1cf3f4c446ff7653a3abb22e6d77602d5bd42f7ea8748",
+    "portfolio_file": "notebooks/05-cubic-fitting-comparison.ipynb",
+    "code_cells": [
+      {
+        "source_cell": 0,
+        "portfolio_cell": 1,
+        "sha256": "876291f7360bdb0e7f160db645182b87f62deabcadfc892a4f5249cf56c8dd25"
+      }
+    ]
+  },
+  {
+    "source_filename": "final numerical hw prt 1.ipynb",
+    "source_sha256": "7a7811903686bb682e25932f3ddda65540885e9082f7872b8ccc98d84eab2900",
+    "portfolio_file": "notebooks/06-interpolation-and-boundary-value-problems.ipynb",
+    "code_cells": [
+      {
+        "source_cell": 0,
+        "portfolio_cell": 1,
+        "sha256": "340d348c02b3c623a56ba9483825ba84fa321aa2608382d36f371bcb25e2279d"
+      },
+      {
+        "source_cell": 3,
+        "portfolio_cell": 4,
+        "sha256": "b22c733d68fa8cdc786a96c0fb2e360d583209e6f0ea3887ca8fa52d92c40a4c"
+      },
+      {
+        "source_cell": 4,
+        "portfolio_cell": 5,
+        "sha256": "12c2e8651e7e1eba02709bda1e5294ac35d144b764f728f4f27e70abea4b45d8"
+      },
+      {
+        "source_cell": 6,
+        "portfolio_cell": 7,
+        "sha256": "92f3b8ca5cf0e24c8c230a0134953a749fb42bd35905c56bc0db97902ddfd8c9"
+      }
+    ]
+  },
+  {
+    "source_filename": "final numerican hw pt 2.ipynb",
+    "source_sha256": "eeb9ad61936c52517a242714da8fc05899b47d7011f81e7cf93afa76136e42e6",
+    "portfolio_file": "notebooks/07-fft-fourier-approximation.ipynb",
+    "code_cells": [
+      {
+        "source_cell": 0,
+        "portfolio_cell": 1,
+        "sha256": "48421d5e9bd8c445f04ccf279abed1af9fcab0a4945f8690f6f90485cb72c0fd"
+      }
+    ]
+  },
+  {
+    "source_filename": "final numerical hw prt 3.ipynb",
+    "source_sha256": "830024e187c0cfb944d81bdefbac99aac4b1ec90c88429bafb1756e666f27453",
+    "portfolio_file": "notebooks/08-fourier-series-and-quadrature.ipynb",
+    "code_cells": [
+      {
+        "source_cell": 0,
+        "portfolio_cell": 1,
+        "sha256": "d17a55183b9a45dcc6c358f44bfbf7a9d70e69bf349c27c3303387223d71d263"
+      },
+      {
+        "source_cell": 2,
+        "portfolio_cell": 3,
+        "sha256": "3ba3c2961186800bd39895ec2ff2c0a29d2ebfe2029cf44804ad983c0387a41e"
+      },
+      {
+        "source_cell": 4,
+        "portfolio_cell": 5,
+        "sha256": "552a06e02bef7715fd606dca88c26973e8f96535584c2652b6d7980c8800efcf"
+      },
+      {
+        "source_cell": 6,
+        "portfolio_cell": 7,
+        "sha256": "c80b2ba5162d423e4a76f509528f271a78deb1cf316f42ef759dcac9c5e9695c"
+      }
+    ]
+  }
+]
