@@ -1,0 +1,44 @@
+[
+  {
+    "assignment": 1,
+    "source_filename": "NA_Spring2026_hw1.tex",
+    "sha256": "6dd47ab2c6232798561ab654f1fa304d8057fd65dd25fdd5b2c7b740a7974029",
+    "reviewed_format": "LaTeX",
+    "pdf_cross_checked": false
+  },
+  {
+    "assignment": 2,
+    "source_filename": "hw2.tex",
+    "sha256": "ea17099a0f49da05817015e292a8f81822023c23914814ea88f9b93a0c72ca5c",
+    "reviewed_format": "LaTeX",
+    "pdf_cross_checked": false
+  },
+  {
+    "assignment": 3,
+    "source_filename": "assignment3 2.tex",
+    "sha256": "1cf338bc81a6f4bdc464e5e3a0b0be0df9819782188d606ebcbf865c5b0df700",
+    "reviewed_format": "LaTeX",
+    "pdf_cross_checked": false
+  },
+  {
+    "assignment": 4,
+    "source_filename": "NA_Spring2026_hw4.tex",
+    "sha256": "cb2ee15f44bb3fd6b80187e18bd2c7c2fae43a0db8f5ba5b597f781d93e746b3",
+    "reviewed_format": "LaTeX",
+    "pdf_cross_checked": false
+  },
+  {
+    "assignment": 5,
+    "source_filename": "assignment5 2.tex",
+    "sha256": "ef44e6ada4325935bdef5930971b7ce2d71eb544e5a662ff18934ceaa096a0f9",
+    "reviewed_format": "LaTeX",
+    "pdf_cross_checked": false
+  },
+  {
+    "assignment": 6,
+    "source_filename": "assignment6 2.tex",
+    "sha256": "3ac7f4d76d228da8417047e005ce779e7c3f4c153044e76cb2dcce683274a02e",
+    "reviewed_format": "LaTeX",
+    "pdf_cross_checked": false
+  }
+]

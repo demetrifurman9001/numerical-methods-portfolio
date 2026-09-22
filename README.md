@@ -1,6 +1,6 @@
 # Numerical Analysis — Computational Coursework
 
-A collection of numerical analysis coursework by Demetri Furman, organized around concrete computational problems: nonlinear equations, linear systems, least squares, eigenvalue sensitivity, interpolation, boundary-value problems, Fourier approximation, and quadrature.
+A collection of Spring 2026 Honors Numerical Analysis coursework at NYU Courant by Demetri Furman, organized around concrete computational problems: nonlinear equations, linear systems, least squares, eigenvalue sensitivity, interpolation, boundary-value problems, Fourier approximation, and quadrature.
 
 The notebooks combine Python implementations, numerical experiments, plots, and written observations. NumPy, SciPy, and Matplotlib support the computations. Some methods are implemented directly; other exercises deliberately use library solvers as building blocks or references.
 
@@ -21,9 +21,9 @@ Start with **03** for least squares and conditioning, **06** for interpolation a
 
 ## Scope and review status
 
-These are eight recovered notebooks, not a claim that every assignment or every written solution has been recovered. Notebook 05 overlaps an exercise in 06. Problem descriptions are reconstructed from the files; exact assignment prompts are still needed to confirm numbering and missing requirements.
+These eight notebooks are matched to the supplied LaTeX prompts for six assignments. They are not a complete recovery of every written solution or required subpart. Notebook 05 overlaps an exercise in 06; notebook 07 is an FFT extension of an Assignment 6 problem. The [assignment map](ASSIGNMENT_MAP.md) identifies the questions, recovered work, and gaps.
 
-Original computational code is preserved. **Notebook 04 contains an incorrect companion matrix and a custom QR solver that fails a reference check. Notebook 08 contains an inconsistent quadrature reference value.** Notebook 01 also has an early derivative/convergence-constant error corrected in a later cell. These issues are described at the top of the affected notebooks and in [REVIEW_NOTES.md](REVIEW_NOTES.md). They should be read as coursework under review.
+Original computational code is preserved. **Notebook 04 contains an incorrect companion matrix and a custom QR solver that fails a reference check. Notebook 08 transcribes the assigned quadrature integrand incorrectly: exp(x^2) instead of (exp(x))^2.** Notebook 01 also has an early derivative/convergence-constant error corrected in a later cell. These issues are described at the top of the affected notebooks and in [REVIEW_NOTES.md](REVIEW_NOTES.md). They should be read as coursework under review.
 
 [VALIDATION.md](VALIDATION.md) separates passing numerical checks, confirmed limitations, and notebook execution. Completing execution alone does not establish numerical correctness.
 
@@ -47,4 +47,4 @@ Run the numerical review checks with:
 
 ## Provenance and assistance
 
-See [PROVENANCE.md](PROVENANCE.md) for original filenames and editorial changes. The root-finding source explicitly records ChatGPT assistance; that disclosure is retained. Portfolio organization, problem summaries, and review checks were prepared with AI assistance. No new solutions are presented as original submitted homework.
+See [PROVENANCE.md](PROVENANCE.md) for original filenames and editorial changes. The root-finding source explicitly records ChatGPT assistance; Assignment 1 expressly permits it for question 5(b-d), and that disclosure is retained. Portfolio organization, problem summaries, and review checks were prepared with AI assistance. No new solutions are presented as original submitted homework.

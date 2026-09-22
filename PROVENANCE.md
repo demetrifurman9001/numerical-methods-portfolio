@@ -17,4 +17,7 @@ Editorial changes: descriptive filenames; a title, problem summary, assignment c
 
 Two numbered downloads of `NumericalAnalysis1` have identical code to each other and contain less material than the unnumbered version; the fuller version was selected. `NA_Rec5.ipynb` contains recitation scaffolding and unfilled exercises and is excluded from the homework showcase. Physics lab, data-structures, and unrelated research notebooks are excluded. A separate linear-algebra notebook attributes work to someone else and is excluded.
 
-Related numerical-analysis PDFs were found, including notebook exports and documents with image-only pages. They are kept locally outside this repository. Their existence does not establish that all prompts or written solutions have been recovered. In particular, the question corresponding to the quadrature reference 1.2668 still needs verification against the original prompt.
+Related numerical-analysis PDFs were found, including notebook exports and documents with image-only pages. They are kept locally outside this repository. Their existence does not establish that all written solutions have been recovered. The user subsequently supplied a course-export folder with PDF and LaTeX prompts for Assignments 1-6. The LaTeX sources were read and used to update the assignment map and notebook context. The PDF versions were not cross-checked. Full instructor prompts are kept locally; this repository contains paraphrased problem descriptions and source filenames/hashes.
+
+
+Assignment-source hashes and filenames are recorded in `assignment_sources.json`. The original computational cells and refreshed outputs remain unchanged by the prompt-alignment update.

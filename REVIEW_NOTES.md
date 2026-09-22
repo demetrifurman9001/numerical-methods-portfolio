@@ -32,4 +32,8 @@ Reported errors are maxima over a finite grid, not certified continuous sup norm
 
 ## 08 — Fourier series, approximation, and quadrature
 
-Question 5 has an unresolved mismatch: the code integrates exp(x^2) sin(x)^2 over [0,1], whose numerical reference is approximately 0.501923283960042, but compares against 1.2668. The resulting error and decimal-accuracy claims are invalid for the coded integral. The original problem statement is needed to establish whether the integrand, bounds, or reference was intended differently. The implementation and this warning are both preserved.
+Assignment 6, question 5 resolves the mismatch: its LaTeX prompt specifies (exp(x))^2 sin(x)^2 = exp(2x) sin(x)^2 over [0,1], with approximate value 1.2668. The notebook instead implements exp(x^2) sin(x)^2, whose integral is approximately 0.501923283960042. The original integrand was transcribed incorrectly; its reported errors and accuracy claims therefore do not answer the assigned question. The original code is preserved for provenance. A corrected version must use np.exp(2*x) * np.sin(x)**2 and assess error against an accurate reference for that integral. The prompt also mixes the rounded target 1.267 with a stated tolerance of approximately 1e-4; these should be distinguished.
+
+## Assignment alignment
+
+The supplied LaTeX prompts identify the three notebooks originally named "final" as material for Assignments 5 and 6. In Assignment 1, the notebook's root-finding labels 3(a-d) map to prompt question 5(a-d), and its tent-map label 5(c) maps to question 6(c). The scalar Newton cell starts at 2.1; the prompt separately requests a run starting at 1.5 for question 2(b). See ASSIGNMENT_MAP.md for the recovery boundaries.
