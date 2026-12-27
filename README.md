@@ -1,12 +1,5 @@
 # Numerical Methods Portfolio
-
-A collection of Spring 2026 Honors Numerical Analysis coursework at NYU Courant by Demetri Furman, organized around concrete computational problems: nonlinear equations, linear systems, least squares, eigenvalue sensitivity, interpolation, boundary-value problems, Fourier approximation, and quadrature.
-
-The notebooks combine Python implementations, numerical experiments, plots, and written observations. NumPy, SciPy, and Matplotlib support the computations. Some methods are implemented directly; other exercises deliberately use library solvers as building blocks or references.
-
-## Explore the work
-
-Start with **03** for least squares and conditioning, **06** for interpolation and finite differences, or **07** for an FFT convergence experiment.
+Documentation of the numerical methods implemented in my Honors Numerical Analysis course work.
 
 | Notebook | Problem explored |
 | --- | --- |
@@ -21,30 +14,7 @@ Start with **03** for least squares and conditioning, **06** for interpolation a
 
 ## Scope and review status
 
-These eight notebooks are matched to the supplied LaTeX prompts for six assignments. They are not a complete recovery of every written solution or required subpart. Notebook 05 overlaps an exercise in 06; notebook 07 is an FFT extension of an Assignment 6 problem. The [assignment map](ASSIGNMENT_MAP.md) identifies the questions, recovered work, and gaps.
+These eight notebooks are matched to the supplied LaTeX prompts for six assignments. They are not a complete recovery of every written solution or required subpart but capture the main problem to be solved. Notebook 05 overlaps an exercise in 06; notebook 07 is an FFT extension of an Assignment 6 problem. The [assignment map](ASSIGNMENT_MAP.md) identifies the questions, recovered work, and gaps.
 
 Original computational code is preserved. **Notebook 04 contains an incorrect companion matrix and a custom QR solver that fails a reference check. Notebook 08 transcribes the assigned quadrature integrand incorrectly: exp(x^2) instead of (exp(x))^2.** Notebook 01 also has an early derivative/convergence-constant error corrected in a later cell. These issues are described at the top of the affected notebooks and in [REVIEW_NOTES.md](REVIEW_NOTES.md). They should be read as coursework under review.
 
-[VALIDATION.md](VALIDATION.md) separates passing numerical checks, confirmed limitations, and notebook execution. Completing execution alone does not establish numerical correctness.
-
-## Run locally
-
-Use Python 3.11 or newer in a virtual environment:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python -m pip install -r requirements.txt
-.\.venv\Scripts\python -m jupyterlab
-```
-
-Open a notebook and run its cells from top to bottom. Notebook 01 includes a 250-by-250 Newton basin sweep; notebook 04 includes a potentially expensive timing experiment up to 512-by-512 matrices.
-
-Run the numerical review checks with:
-
-```powershell
-.\.venv\Scripts\python tools/validate.py
-```
-
-## Provenance and assistance
-
-See [PROVENANCE.md](PROVENANCE.md) for original filenames and editorial changes. The root-finding source explicitly records ChatGPT assistance; Assignment 1 expressly permits it for question 5(b-d), and that disclosure is retained. Portfolio organization, problem summaries, and review checks were prepared with AI assistance. No new solutions are presented as original submitted homework.
