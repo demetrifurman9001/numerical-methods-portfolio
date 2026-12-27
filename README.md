@@ -1,5 +1,5 @@
 # Numerical Methods Portfolio
-Documentation of the numerical methods implemented in my Honors Numerical Analysis course work.
+Documentation of the numerical methods implemented in my Honors Numerical Analysis(MATH-UA 358, Courant Instititue of Mathematics) coursework.
 
 | Notebook | Problem explored |
 | --- | --- |
